@@ -1,5 +1,17 @@
 # Remora Link
 
+> [!WARNING]
+> **Remora Link is no longer maintained.** This repository was archived in December 2026 and gets no
+> more fixes, including security fixes.
+>
+> - **Use instead:** [T3 Code](https://github.com/pingdotgg/t3code) controls Codex, Claude Code and
+>   other coding agents from a phone or computer.
+> - **Last state:** this copy stopped in July 2026. The host moved into
+>   [`services/remora-link`](https://github.com/amanthanvi/remora/tree/main/services/remora-link) of
+>   the Remora repository, which is archived too.
+> - **Not published:** the `remora-link` npm package described below was never released.
+> - **Unfinished work** is in `t3code/command-center-domain` and the `archive/` branches.
+
 ![Remora mascot](assets/remora-logo.png)
 
 Remora Link is the desktop host for the Remora mobile apps. It discovers,
